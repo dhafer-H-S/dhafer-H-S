@@ -8,23 +8,10 @@
 - 👨‍💻 Check out all of my projects on [GitHub](https://github.com/dhafer-H-S).
 - ⚡ Fun fact: **Coding is a passion, not just a profession!**
 
----
 
-<h2 align="center"><u><b>🚀 About Me</b></u></h2>
-<div align="center">
-  <a href="https://www.badfi.tech" target="_blank">
-    <img src="BADFI-Tech.png" alt="BADFI Tech - Dhafer Hamza Sfaxi - Founder and CTO" style="border-radius: 10px; max-width: 100%;" />
-  </a>
-</div>
+<h2 align="center"><u><b>🌟 About Me</b></u></h2>
 
-👨‍💼 **Founder and CTO of BADFI Tech**  
-As the visionary behind BADFI Tech, I lead a dedicated team passionate about building secure, innovative platforms tailored to client needs.
-
----
-
-<h2 align="center"><u><b>🌟 About BADFI Tech</b></u></h2>
-
-**BADFI Tech** is a technology company committed to creating innovative, client-focused solutions. Our approach combines cutting-edge technology with deep industry knowledge to deliver tailored services. At BADFI Tech, we prioritize speed, execution, optimization, and security in every project we undertake.
+**my approach combines cutting-edge technology with deep industry knowledge to deliver tailored services. At BADFI Tech, we prioritize speed, execution, optimization, and security in every project we undertake.
 
 **Services Offered:**
 1. **Custom Web Development**:  
