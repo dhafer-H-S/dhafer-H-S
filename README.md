@@ -9,7 +9,7 @@
 
 I build intelligent systems end to end: safety and control software, embedded firmware, simulation and automated tests, LLM agents, cloud platforms and data pipelines.
 
-- **Sea Lion amphibious robot**: I build its AI autonomy module as a freelance contractor. The work started in 2026, when I was Research Assistant to Dr. George Tsaramirsis at the University of Wollongong in Dubai.
+- **Sea Lion amphibious robot**, a research project with Amity University Dubai: I build its AI autonomy module as a freelance contractor. I joined the project in 2026 while Research Assistant to Dr. George Tsaramirsis at the University of Wollongong in Dubai.
 - **Technical Lead** at NovaFekra AI Solutions in 2026. I built NovaArc, an agentic IDE, and class24.ai.
 - I work in Arabic, English and French.
 
@@ -17,7 +17,9 @@ I build intelligent systems end to end: safety and control software, embedded fi
 
 ## Sea Lion: AI autonomy for an amphibious robot
 
-A robot with four legs and four thrusters that walks on land and swims underwater. I build its autonomy and safety software and test it in simulation before it runs on hardware.
+Sea Lion is a research project with Amity University Dubai: an amphibious robot for search, rescue and underwater inspection. Each of its four legs carries a thruster, and rotating the leg re-aims the thrust, so the same joints serve walking on land and swimming underwater. Mission scenarios: shallow water, beach landing, flooded infrastructure and submerged tunnel inspection, with a design target of 30 m depth.
+
+I build its autonomy and safety software and test it in simulation before it runs on hardware.
 
 <table>
   <tr>
