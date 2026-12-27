@@ -6,21 +6,23 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6ed
 .w1{animation:drift 7s linear infinite}.w2{animation:drift 11s linear infinite reverse}
 .bot{animation:bob 3.2s ease-in-out infinite}
 .led{animation:blink 1.6s steps(1) infinite}
-.role{opacity:0;animation:cycle 12s infinite}
+.role{opacity:0;animation:cycle 16s infinite}
 @keyframes step{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
 @keyframes spin{50%{transform:scaleX(.15)}}
 @keyframes drift{to{transform:translateX(180px)}}
 @keyframes bob{50%{transform:translateY(7px)}}
 @keyframes blink{50%{opacity:.2}}
-@keyframes cycle{0%{opacity:0}3%,30%{opacity:1}33%,100%{opacity:0}}
+@keyframes cycle{0%{opacity:0}2%,23%{opacity:1}25%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}}
 </style>
 <rect width="900" height="260" rx="14" fill="#0d1117"/>
 <text x="40" y="82" font-size="36" font-weight="700">Dhafer Hamza Sfaxi</text>
 <text x="40" y="118" font-size="17" style="fill:#8b949e">AI &amp; Software Engineer</text>
+<g transform="translate(560,58)"><g class="bot" style="animation-delay:-1.4s"><g transform="translate(-52,-8)"><ellipse class="prop" rx="24" ry="3"/></g><path d="M-52 -6 V6" stroke="#d29922" stroke-width="3"/><g transform="translate(52,-8)"><ellipse class="prop" rx="24" ry="3"/></g><path d="M52 -6 V6" stroke="#d29922" stroke-width="3"/><path d="M-52 6 H52" stroke="#d29922" stroke-width="4"/><rect x="-18" y="-2" width="36" height="18" rx="8" fill="#161b22" stroke="#d29922" stroke-width="3"/><circle class="led" cx="0" cy="7" r="3" style="fill:#f85149"/></g></g>
 <text class="role r1" x="40" y="160" font-size="18" style="fill:#58a6ff">&gt; autonomy for an amphibious robot</text>
 <text class="role" x="40" y="160" font-size="18" style="fill:#3fb950;animation-delay:4s">&gt; AI agents that write and fix code</text>
 <text class="role" x="40" y="160" font-size="18" style="fill:#d29922;animation-delay:8s">&gt; data pipelines and cloud platforms</text>
+<text class="role" x="40" y="160" font-size="18" style="fill:#f85149;animation-delay:12s">&gt; next: an autonomous drone</text>
 <g class="bot"><g transform="translate(626,150)"><g class="leg" style="animation-delay:0s"><path d="M0 0 L-14 26 L-8 52"/><circle r="5"/><circle cx="-14" cy="26" r="4"/><g transform="translate(-8,56)"><circle r="8"/><ellipse class="prop" rx="7" ry="2"/></g></g></g><g transform="translate(666,150)"><g class="leg" style="animation-delay:-0.8s"><path d="M0 0 L-14 26 L-8 52"/><circle r="5"/><circle cx="-14" cy="26" r="4"/><g transform="translate(-8,56)"><circle r="8"/><ellipse class="prop" rx="7" ry="2"/></g></g></g><g transform="translate(754,150)"><g class="leg" style="animation-delay:-0.4s"><path d="M0 0 L14 26 L8 52"/><circle r="5"/><circle cx="14" cy="26" r="4"/><g transform="translate(8,56)"><circle r="8"/><ellipse class="prop" rx="7" ry="2"/></g></g></g><g transform="translate(794,150)"><g class="leg" style="animation-delay:-1.2s"><path d="M0 0 L14 26 L8 52"/><circle r="5"/><circle cx="14" cy="26" r="4"/><g transform="translate(8,56)"><circle r="8"/><ellipse class="prop" rx="7" ry="2"/></g></g></g>
 <rect x="610" y="112" width="200" height="44" rx="20" fill="#161b22" stroke="#58a6ff" stroke-width="3"/>
 <circle class="led" cx="786" cy="134" r="6" style="fill:#3fb950"/>

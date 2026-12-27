@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" role="img" aria-label="NovaArc: OPEN SOURCE. Prompt to running app, in the browser. Built at NovaFekra. Apache 2.0.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;font-size:13px}
+.t{fill:#e6edf3;font-size:18px;font-weight:700}
+.p{animation:pulse 1.8s ease-in-out infinite}
+.f{stroke-dasharray:10 8;animation:flow 1.2s linear infinite}
+.sc{animation:scan 6s linear infinite}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes flow{to{stroke-dashoffset:-36}}
+@keyframes scan{from{transform:translateX(-90px)}to{transform:translateX(430px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="c"><rect width="430" height="170" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="430" height="170" fill="#0d1117"/>
+<rect class="sc" y="0" width="90" height="3" fill="#58a6ff"/></g>
+<rect x=".5" y=".5" width="429" height="169" rx="12" fill="none" stroke="#30363d"/>
+<text class="t" x="20" y="38">NovaArc</text>
+<circle class="p" cx="28" cy="62" r="5" style="fill:#58a6ff"/><text x="40" y="67" style="fill:#58a6ff">OPEN SOURCE</text>
+<text x="20" y="97">Prompt to running app, in the browser.</text><text x="20" y="116">Built at NovaFekra. Apache 2.0.</text>
+<path class="f" d="M20 134 H410" stroke="#58a6ff" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<text x="20" y="155">TypeScript · Remix · Cloudflare</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" role="img" aria-label="Art Gallerie Life: RUNNING. AI automation for creative tasks and customer service of an art store.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;font-size:13px}
+.t{fill:#e6edf3;font-size:18px;font-weight:700}
+.p{animation:pulse 1.8s ease-in-out infinite}
+.f{stroke-dasharray:10 8;animation:flow 1.2s linear infinite}
+.sc{animation:scan 6s linear infinite}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes flow{to{stroke-dashoffset:-36}}
+@keyframes scan{from{transform:translateX(-90px)}to{transform:translateX(430px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><clipPath id="c"><rect width="430" height="170" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="430" height="170" fill="#0d1117"/>
+<rect class="sc" y="0" width="90" height="3" fill="#3fb950"/></g>
+<rect x=".5" y=".5" width="429" height="169" rx="12" fill="none" stroke="#30363d"/>
+<text class="t" x="20" y="38">Art Gallerie Life</text>
+<circle class="p" cx="28" cy="62" r="5" style="fill:#3fb950"/><text x="40" y="67" style="fill:#3fb950">RUNNING</text>
+<text x="20" y="97">AI automation for creative tasks and</text><text x="20" y="116">customer service of an art store.</text>
+<path class="f" d="M20 134 H410" stroke="#3fb950" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<text x="20" y="155">automation · Stripe checkout</text>
+</svg>

@@ -28,8 +28,47 @@ $ ./dhafer --status
 [ OK ] ai_agents      2 years
 [ RUN] sea_lion       AI autonomy module (freelance contractor)
 [ .. ] bsc_software   AI specialization, Istanbul Atlas University
+[ .. ] drone          autonomous drone, starting now
 [WAIT] next_mission   open to AI engineering and robotics autonomy roles
 ```
+
+## Project hangar
+
+Robots, AI products and experiments. Blue cards are open: read the code, open an issue, send a pull request.
+
+<table>
+  <tr><td width="50%"><a href="#sea-lion-ai-autonomy-for-an-amphibious-robot"><img src="assets/cards/sea-lion.svg" width="100%" alt="Sea Lion: active. Amphibious robot: walks and swims. Autonomy, safety code, digital twin."></a></td><td width="50%"><a href="#the-drone-first-sketch"><img src="assets/cards/drone.svg" width="100%" alt="Autonomous Drone: starting. My next build. A drone that flies on its own. Notes will land here."></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/dhafer-H-S/NovaArc-robotics"><img src="assets/cards/novaarc.svg" width="100%" alt="NovaArc: open source. Prompt to running app, in the browser. Built at NovaFekra. Apache 2.0."></a></td><td width="50%"><a href="https://github.com/dhafer-H-S/NovaArc-robotics"><img src="assets/cards/robotics.svg" width="100%" alt="NovaArc Robotics: open source. Robot idea to parts, wiring, firmware and simulation."></a></td></tr>
+  <tr><td width="50%"><img src="assets/cards/class24.svg" width="100%" alt="class24.ai: built 2026. AI learning platform: tutor, RAG, adaptive testing, auto-grading."></td><td width="50%"><img src="assets/cards/art.svg" width="100%" alt="Art Gallerie Life: running. AI automation for creative tasks and customer service of an art store."></td></tr>
+  <tr><td width="50%"><img src="assets/cards/dersly.svg" width="100%" alt="Dersly: in development. A new AI study application."></td><td width="50%"><img src="assets/cards/forma.svg" width="100%" alt="Forma AI: project. AI and computer-vision fitness app with an AI coach."></td></tr>
+  <tr><td width="50%"><img src="assets/cards/video.svg" width="100%" alt="AI Video Coder: project. An agent that turns an idea into a coded video and renders it."></td><td width="50%"><a href="https://github.com/dhafer-H-S/GreenThumb"><img src="assets/cards/farming.svg" width="100%" alt="Smart Farming: public code. Crop and fertilizer advice, plant disease detection from leaf photos."></a></td></tr>
+</table>
+
+---
+
+## The drone: first sketch
+
+My next build is an autonomous drone. This is a starting idea, not a finished design. It reuses the rule from Sea Lion: the AI proposes, fixed code decides, the pilot can always take over.
+
+```mermaid
+flowchart LR
+    C["Camera and sensors"] --> P["Perception"]
+    P --> A["AI planner<br/>proposes a route"]
+    A --> V{"Safety checks<br/>fixed code"}
+    V -- pass --> F["Flight controller"]
+    V -- fail --> H["Hold or land"]
+    R["Pilot remote"] --> F
+    F --> M["Motors"]
+```
+
+**Ideas on the table**
+
+- Find and follow a target with on-board vision.
+- Fly an inspection route and report what it sees.
+- Send a drone ahead to scout for a ground or water robot.
+- Test every behaviour in simulation before the first real flight.
+
+---
 
 ## News and current work
 
@@ -37,7 +76,9 @@ $ ./dhafer --status
 |---|---|---|
 | 2026 to present | **Sea Lion**: autonomy and safety software for an amphibious robot | 🟢 Active |
 | Now | **Sea Lion skill layer**: typed skill plans, validator, behaviour tree | 🟡 In progress |
+| Next | **Autonomous drone**: new build, first sketch above | 🟠 Starting |
 | Next | **Sea Lion hardware bring-up**: from simulation to the real robot | ⚪ Not started |
+| Open now | **[NovaArc](https://github.com/dhafer-H-S/NovaArc-robotics)**: public under Apache 2.0, pull requests welcome | 🔵 Open source |
 | 2026 | **NovaArc** and **class24.ai**, built as Technical Lead at NovaFekra AI Solutions | ✅ Past role |
 
 ## Break the robot
@@ -182,12 +223,9 @@ flowchart LR
 
 ---
 
-## Other work
+## Writing
 
-- **Smart Farming, Bright Future**: crop and fertilizer recommendation and plant disease detection from leaf images with a CNN (ResNet-9, PyTorch), served with Flask.
-- **Forma AI**: AI and computer-vision fitness application. Cloudflare Workers backend, Expo mobile app, React web admin.
-- **AI Video Coder**: an agent that turns a natural-language idea into a coded video composition and renders it.
-- **Technical articles** on my portfolio: activation functions, attention mechanisms, a neural network from scratch, optimization, Bayesian hyperparameter tuning, C compilation internals.
+Technical articles on my [portfolio](https://dhafer-hamza-sfaxi-portfolio.vercel.app): activation functions, attention mechanisms, a neural network from scratch, optimization, Bayesian hyperparameter tuning, C compilation internals.
 
 ---
 
