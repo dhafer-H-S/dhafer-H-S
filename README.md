@@ -1,5 +1,6 @@
-<h1 align="center">Dhafer Hamza Sfaxi</h1>
-<p align="center"><b>AI & Software Engineer</b> · Autonomous Systems · AI Agents · Data</p>
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Dhafer Hamza Sfaxi, AI and software engineer. A schematic four-legged amphibious robot walking above water.">
+</p>
 <p align="center">
   Istanbul, Türkiye ·
   <a href="https://dhafer-hamza-sfaxi-portfolio.vercel.app">Portfolio</a> ·
@@ -12,6 +13,61 @@ I build intelligent systems end to end: safety and control software, embedded fi
 - **Sea Lion amphibious robot**, a research project with Amity University Dubai: I build its AI autonomy module as a freelance contractor. I joined the project in 2026 while Research Assistant to Dr. George Tsaramirsis at the University of Wollongong in Dubai.
 - **Technical Lead** at NovaFekra AI Solutions in 2026. I built NovaArc, an agentic IDE, and class24.ai.
 - I work in Arabic, English and French.
+
+---
+
+## Boot log
+
+```text
+$ ./dhafer --status
+
+[ OK ] location       Istanbul, Türkiye
+[ OK ] languages      Arabic, English, French
+[ OK ] databases      5+ years
+[ OK ] ai_automation  3 years
+[ OK ] ai_agents      2 years
+[ RUN] sea_lion       AI autonomy module (freelance contractor)
+[ .. ] bsc_software   AI specialization, Istanbul Atlas University
+[WAIT] next_mission   open to AI engineering and robotics autonomy roles
+```
+
+## News and current work
+
+| When | What | State |
+|---|---|---|
+| 2026 to present | **Sea Lion**: autonomy and safety software for an amphibious robot | 🟢 Active |
+| Now | **Sea Lion skill layer**: typed skill plans, validator, behaviour tree | 🟡 In progress |
+| Next | **Sea Lion hardware bring-up**: from simulation to the real robot | ⚪ Not started |
+| 2026 | **NovaArc** and **class24.ai**, built as Technical Lead at NovaFekra AI Solutions | ✅ Past role |
+
+## Break the robot
+
+Pick a failure. Click to see what stops it.
+
+<details>
+<summary><b>The IMU dies while underwater</b></summary>
+<br>
+In simulation, the robot reaches a safe state in 0.15 s.<br><br>
+<img src="assets/sea-lion-safe-stop.gif" width="360" alt="Simulation of an IMU failure underwater">
+</details>
+
+<details>
+<summary><b>The AI model proposes a bad plan</b></summary>
+<br>
+The model never sends motor commands. It only proposes a typed skill plan, and fixed code checks it first. This skill layer is still in progress.
+</details>
+
+<details>
+<summary><b>The software stops talking to the firmware</b></summary>
+<br>
+The Teensy 4.1 firmware has its own watchdogs and a latching kill.
+</details>
+
+<details>
+<summary><b>The pilot wants control back</b></summary>
+<br>
+The mode supervisor sits between every command source and the robot. It can always fall back to the pilot or to the safe state.
+</details>
 
 ---
 
